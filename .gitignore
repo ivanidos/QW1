@@ -1,0 +1,40 @@
+```
+# Dependencies
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build/Cache
+build/
+dist/
+*.phar
+*.so
+*.dll
+*.exe
+*.out
+*.o
+*.obj
+
+# PHP specific
+*.php~
+phpunit.xml.dist
+coverage/
+```
