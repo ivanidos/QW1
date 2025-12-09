@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Афиша мероприятий</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Афиша мероприятий</h1>
+        <button id="showFormBtn">Добавить мероприятие</button>
+    </header>
+
+    <main>
+        <div id="eventForm" class="event-form hidden">
+            <h2 id="formTitle">Добавить новое мероприятие</h2>
+            <form id="eventDataForm">
+                <input type="hidden" id="eventId">
+                <div class="form-group">
+                    <label for="title">Название:</label>
+                    <input type="text" id="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Описание:</label>
+                    <textarea id="description" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="date_event">Дата и время:</label>
+                    <input type="datetime-local" id="date_event" required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Место проведения:</label>
+                    <input type="text" id="location" required>
+                </div>
+                <div class="form-group">
+                    <label for="image_url">URL изображения (необязательно):</label>
+                    <input type="url" id="image_url">
+                </div>
+                <button type="submit">Сохранить</button>
+                <button type="button" id="cancelBtn">Отмена</button>
+            </form>
+        </div>
+
+        <div id="eventsContainer">
+            <!-- События будут загружены сюда динамически -->
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
