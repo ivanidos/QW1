@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AliExpress Finder",
+  "version": "1.0",
+  "description": "Поиск дешевых товаров на AliExpress по заданному списку",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AliExpress Finder"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.aliexpress.ru/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": [
+    "https://*.aliexpress.ru/*"
+  ]
+}
