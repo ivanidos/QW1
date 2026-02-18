@@ -1,0 +1,43 @@
+```php
+# Environment and configuration
+.env
+.env.local
+.env.*
+
+# Database
+database.sqlite
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PHP specific
+*.php~
+phpunit.xml
+phpunit.xml.dist
+composer.lock
+vendor/
+
+# Web server
+.htaccess
+.web-server-pid
+
+# Backup files
+*~
+*.bak
+*.backup
+```
