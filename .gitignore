@@ -1,0 +1,1 @@
+Nothing should be ignored based on the provided file changes. The added files are all PHP source files and a README markdown file, which are legitimate project files that should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that need to be ignored in the current change set.
